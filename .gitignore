@@ -1,0 +1,7 @@
+deploy.R
+install_rsconnect.R
+setup_and_data.R
+rsconnect/
+.Rhistory
+.RData
+.Rproj.user/
